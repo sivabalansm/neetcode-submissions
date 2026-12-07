@@ -11,10 +11,12 @@
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sivabalansm/neetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/sivabalansm/neetcode-submissions/tree/master/0079-word-search) |
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sivabalansm/neetcode-submissions/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/sivabalansm/neetcode-submissions/tree/master/0079-word-search) |
 ## Depth-First Search
 |  |
@@ -54,4 +56,12 @@
 |  |
 | ------- |
 | [4301-minimize-array-sum-using-divisible-replacements](https://github.com/sivabalansm/neetcode-submissions/tree/master/4301-minimize-array-sum-using-divisible-replacements) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sivabalansm/neetcode-submissions/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sivabalansm/neetcode-submissions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
