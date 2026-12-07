@@ -6,6 +6,7 @@
 | ------- |
 | [0079-word-search](https://github.com/sivabalansm/neetcode-submissions/tree/master/0079-word-search) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sivabalansm/neetcode-submissions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0907-koko-eating-bananas](https://github.com/sivabalansm/neetcode-submissions/tree/master/0907-koko-eating-bananas) |
 ## String
 |  |
 | ------- |
@@ -38,4 +39,8 @@
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/sivabalansm/neetcode-submissions/tree/master/0380-insert-delete-getrandom-o1) |
+## Binary Search
+|  |
+| ------- |
+| [0907-koko-eating-bananas](https://github.com/sivabalansm/neetcode-submissions/tree/master/0907-koko-eating-bananas) |
 <!---LeetCode Topics End-->
